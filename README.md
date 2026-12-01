@@ -11,7 +11,7 @@ The app has no tile, and visitors never open it directly:
   and tile icon) and the stay in progress, and flags the request in the
   identity it signs. Messages that don't come from the hub's submit endpoint
   are refused.
-- **Inbox**: admins open it from the owner menu (**Feedback inbox**). It lists
+- **Inbox**: admins open it from the admin menu (**Feedback inbox**). It lists
   every message with its page and stay; messages can be marked read or unread
   and deleted, one at a time or in bulk. Anyone else gets a 404.
 - **Unread badge**: the app keeps the unread count in its app state
