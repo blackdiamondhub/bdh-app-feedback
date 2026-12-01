@@ -2,7 +2,7 @@ from bdh_sdk import PluginSpec
 from bdh_sdk.plugins import LIFECYCLE_ON_DEMAND, NETWORK_NONE
 
 # No tile: visitors write from the hub's top-bar pill (the hub posts the message
-# here), and admins open the inbox from the owner menu.
+# here), and admins open the inbox from the admin menu.
 spec = PluginSpec(
     id="feedback",
     app="feedback",
